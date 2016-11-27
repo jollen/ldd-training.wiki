@@ -6,3 +6,7 @@ Welcome to the ldd-training wiki!
 set bootargs console=ttyS0 root=/dev/ram0 rw ramdisk=8192
 bootm 30f00000 32000000
 ```
+
+# 能力測驗
+
+* http://blog.csdn.net/lhhero701/article/details/51171948
