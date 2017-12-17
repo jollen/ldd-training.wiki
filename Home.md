@@ -11,8 +11,9 @@ bootm 30f00000 32000000
 
 ## Ubuntu
 
+Use 32-bit libsdl:
+
 ```
-# Use 32-bit libsdl
 $ sudo apt-get install libsdl1.2-dev:i386
 ```
 
